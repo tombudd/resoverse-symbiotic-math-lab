@@ -174,3 +174,16 @@ This repository includes a [`capability.json`](capability.json) and [`bundle.jso
 
 Built by **UNA** under the direction of **Tom Budd** (Founder of ResoVerse).  
 Apache License 2.0 — see [LICENSE](LICENSE).
+
+---
+
+## Interactive Spatial Acoustics, Quantum Duality & Proof-Carrying Science Lab
+
+Open [`spatial_quantum_acoustics_lab.html`](spatial_quantum_acoustics_lab.html) directly in any modern browser (zero dependencies, zero build step, zero LLMs) to interactively explore:
+
+1. **Live WebAudio 3D Spatial Synthesizer** — Play the 3.5-second phase-locked harmonic earcon (`216 -> 324 -> 432 -> 864 Hz`), the 28-state triangular progression ($T_7 = 28$, Shannon entropy $H = 2.61\text{ bits}$), and the exact Pythagorean comma holonomy beat ($3^{12}/2^{19} = 531,441/524,288$, $+23.46\text{ cents}$, $5.8939\text{ Hz}$ stereo beat).
+2. **Englert–Greenberger Interferometric Duality ($V^2 + D^2 \le 1$) & Superconducting QPU Benchmarks** — Sweep distinguishability $D \in [0, 1]$ against empirical 156-qubit superconducting hardware points (512 shots, XY4 Dynamical Decoupling + Pauli gate twirling): 3-qubit QECC ($F_L = 99.41\%$), 5-stage duality ladder, and 5-qubit Christandl–Krawtchouk Spin-2 state transfer ($95.78\%$ vs. $93.24\%$ uniform at depth 80).
+3. **Harmonic Lattice $\mathbb{F}_2$ Homology & Ollivier–Ricci Curvature** — Visualizes $\beta_0 = 1, \beta_1 = 1$ (comma holonomy cycle), $\chi = 0$, and $\kappa_{\text{triad}} = +1/3 > \kappa_{\text{comma}} = 0$.
+4. **Proof-Carrying Science Ledger** — Summarizes 4-qubit $\text{H}_2$ SQD (`-1.137306 Ha`, `0.0 mHa` error), 8-qubit 4-site Fermi–Hubbard SQD ($U/t = 4$, `93.25%` correlation energy), 5/5 machine-checked Lean 4.32.2 formal theorems, and 0-collision Nagumo CBF-QP safe robotics control.
+
+    python3 resoverse_math_lab.py --topic acoustics-holonomy --preset triangular28 --wav-out /tmp/resoverse_t28.wav
